@@ -38,12 +38,9 @@ Welcome to the testing_toolchains wiki!
 		- Version control: Github
 
 	- Outcome delivery:
-		- 
 
 ### Project Management Plan
 	- Meeting:
 	- Project Quality Goals:
 	- Project risk analysis:
-		  Risk name:						- How to avoid:						- Plan B:
-		- 
 	- Reference:
