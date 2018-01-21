@@ -8,11 +8,14 @@ Welcome to the testing_toolchains wiki!
 	- Date: 21/01/2018
 
 ### Introduction
-	- The developers want to ensure that the outcome product shall be met the requirements and passed all test cases. Thus, the main purpose of this project is to analysis, implement the appropriate testing toolchains for testing.  
+	- The developers want to ensure that the outcome product shall be met the requirements and passed all test cases. 
+          Thus, the main purpose of this project is to analysis, implement the appropriate testing toolchains for testing.  
 
-	- The scope of the project is to implement and test the C programming projects by using the toolchains which have been chosen in this project.
+	- The scope of the project is to implement and test the C programming projects by using the toolchains which have 
+          been chosen in this project.
 
-	- The outcome product shall be the complete software which shall be met all the requirements and passed all test cases. 
+	- The outcome product shall be the complete software which shall be met all the requirements and passed all test 
+          cases. 
 
 #### Organization
 	- Project group: 
